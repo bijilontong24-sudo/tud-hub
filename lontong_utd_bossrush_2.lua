@@ -404,7 +404,7 @@ do
         -- auto execute: start this script again after a teleport / rejoin
         -- the Auto Execute button on the stats box switches it on or off and remembers the choice on this device
         AutoExecute  = true,
-        ReloadFiles  = {}
+        ReloadFiles  = { "lontong_utd_bossrush_2.lua" }   -- this script, restarted after a teleport (needs the file saved in your workspace folder)
         LoaderURL    = "https://raw.githubusercontent.com/bijilontong24-sudo/tud-hub/refs/heads/main/lontong_utd_bossrush_2.lua",
 
         -- auto optimizer
