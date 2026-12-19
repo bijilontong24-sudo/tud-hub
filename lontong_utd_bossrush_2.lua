@@ -405,7 +405,7 @@ do
         -- the Auto Execute button on the stats box switches it on or off and remembers the choice on this device
         AutoExecute  = true,
         ReloadFiles  = {}
-        LoaderURL    = "https://raw.githubusercontent.com/bijilontong24-sudo/tud-hub/refs/heads/main/lontong_utd_bossrush_2.lua",
+        LoaderURL    = "",
 
         -- auto optimizer
         Optimize     = true,
